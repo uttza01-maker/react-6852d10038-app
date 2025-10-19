@@ -1,0 +1,288 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+/* ส่วนหัว (ไอคอน, H1, P) */
+.app-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.header-icon {
+  width: 80px; /* ขนาดไอคอนบนสุด */
+  height: 80px;
+  margin-bottom: 20px;
+}
+
+.app-header h1 {
+  font-size: 2.25rem; /* 36px */
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.app-header p {
+  font-size: 1.125rem; /* 18px */
+  color: #6c757d; /* สีเทาเข้ม */
+  margin: 0;
+}
+
+/* ส่วนที่เก็บการ์ด */
+.card-container {
+  display: flex;
+  flex-wrap: wrap; /* ให้ขึ้นบรรทัดใหม่บนจอมือถือ */
+  justify-content: center;
+  gap: 30px; /* ระยะห่างระหว่างการ์ด */
+  width: 100%;
+  max-width: 1100px;
+}
+
+/* สไตล์ของการ์ดแต่ละใบ */
+.calc-card {
+  background-color: #ffffff;
+  border-radius: 16px; /* ขอบมน */
+  border: 1px solid #e9ecef; /* เส้นขอบสีเทาอ่อน */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* เงาจางๆ */
+  padding: 30px;
+  text-align: center;
+  width: 320px; /* ความกว้างของการ์ด */
+  box-sizing: border-box;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* เอฟเฟกต์เมื่อเมาส์ชี้ */
+.calc-card:hover {
+  transform: translateY(-5px); /* ขยับขึ้นเล็กน้อย */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.card-icon {
+  width: 130px; /* ขนาดไอคอนในการ์ด */
+  height: 130px;
+  margin-bottom: 20px;
+}
+
+.calc-card h3 {
+  font-size: 1.5rem; 
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #212529;
+}
+
+.calc-card p {
+  font-size: 1rem; 
+  color: #495057;
+  line-height: 1.5;
+  margin: 0;
+}
+.card-link {
+  text-decoration: none; 
+  color: inherit;       
+  display: block;       
+}
+.bmi-page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+
+.bmi-card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 400px; 
+  text-align: center;
+  box-sizing: border-box;
+}
+
+
+.bmi-icon {
+  width: 80px;
+  height: 80px;
+  margin-bottom: 1rem;
+}
+
+.bmi-card h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.75rem;
+  color: #333;
+}
+
+.bmi-card p {
+  margin: 0 0 2rem 0;
+  color: #666;
+  font-size: 1rem;
+}
+
+
+.input-group {
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #555;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+
+.btn {
+  width: 100%;
+  padding: 0.85rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.btn-primary {
+  background-color: #0d6efd; 
+  color: white;
+  margin-bottom: 1rem;
+}
+
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
+
+.btn-secondary {
+  background-color: #f0f0f0;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.btn-secondary:hover {
+  background-color: #e0e0e0;
+}
+
+
+.result-display,
+.result-interpretation {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  box-sizing: border-box;
+}
+
+.result-display {
+  background-color: #f9f9f9;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.result-display strong {
+  color: #0d6efd;
+  font-size: 1.25rem;
+  margin-left: 0.5rem;
+}
+
+.result-interpretation {
+  background-color: #f0f0f0;
+  color: #333;
+  font-weight: bold;
+}
+
+
+.back-link {
+  margin-top: 1.5rem;
+  color: #0d6efd;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+.btn-danger {
+  background-color: #dc3545; 
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+.btn-danger:hover {
+  background-color: #c82333; 
+}
+
+
+.gender-options {
+  display: flex; 
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.gender-options input[type="radio"] {
+ 
+  opacity: 0;
+  position: fixed;
+  width: 0;
+}
+
+.gender-options .radio-label {
+  display: inline-block;
+  background-color: #f0f0f0;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  margin-right: 0.5rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 500;
+  border: 2px solid transparent;
+}
+
+
+.gender-options input[type="radio"]:checked + .radio-label {
+  background-color: #e6f0ff; 
+  color: #0d6efd;
+  border-color: #0d6efd; 
+  font-weight: bold;
+}
+.input-group select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  box-sizing: border-box; 
+  background-color: white; 
+  font-family: inherit; 
+  color: #333;
+  -webkit-appearance: none; 
+  -moz-appearance: none; 
+  appearance: none; 
+  
+  
+  background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23666666%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E');
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 12px;
+}
